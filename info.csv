@@ -1,0 +1,27 @@
+Employee_ID,Age,Gender,Experience,Education,Department,Salary
+101,25,Male,2,BTech,IT,30000
+102,28,Female,4,MBA,HR,45000
+103,30,Male,6,BTech,IT,50000
+104,100,Female,5,MBA,Finance,55000
+105,35,Male,10,MTech,IT,75000
+106,28,Female,4,MBA,HR,45000
+107,200,male,8,BTech,IT,65000
+108,32,,7,MTech,Finance,70000
+109,27,Female,,BCA,IT,35000
+110,29,Male,5,BTech,HR,
+111,31,f,6,mba,Finance,60000
+112,24,Male,1,BCA,IT,25000
+113,40,Female,15,mtech,Finance,95000
+114,26,Male,3,BTech,IT,38000
+115,33,Female,9,MBA,HR,80000
+116,29,Male,5,BTech,HR,48000
+117,45,Male,20,MTech,IT,120000
+118,22,Female,0,BCA,HR,22000
+119,34,Male,11,MBA,Finance,85000
+120,28,Female,4,MBA,HR,45000
+121,27,M,3,BTech,IT,40000
+122,25,Female,5,MBA,HR,50000
+123,255,Male,7,B.TECH,Information Technology,60000
+
+
+
